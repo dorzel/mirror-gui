@@ -70,6 +70,7 @@
     "@types/uuid": "^10",
     "@vitejs/plugin-react": "^6",
     "@vitest/coverage-v8": "^4.1.0",
+    "esbuild": "^0.28.1",
     "eslint": "^9.39.3",
     "eslint-plugin-react-hooks": "^7.0.1",
     "globals": "^17.4.0",
